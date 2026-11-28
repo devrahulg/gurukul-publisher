@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep066-HI.mp4"
   },
   "caption": "Kiro + GitHub और GitLab: आपके IDE से PRs\n\nKiro आपके लिए पुल रिक्वेस्ट खोल सकता है।\n\nरोज़ एक Kiro टिप, हिंदी में। Episode 66.\n\n#KiroGitHub #KiroGitLab #PRAutomation #KiroHindi #theAIgurukul",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-11-28T21:38:36Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-11-28T21:38:36Z"
 }

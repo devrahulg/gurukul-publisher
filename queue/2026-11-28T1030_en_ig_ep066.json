@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep066-EN.mp4"
   },
   "caption": "Kiro + GitHub and GitLab: PRs From Your IDE\n\nKiro can open your pull request for you.\n\nOne Kiro tip a day. Episode 66.\n\n#KiroGitHub #KiroGitLab #PRAutomation #theAIgurukul #commentbelow",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-11-28T21:38:36Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-11-28T21:38:36Z"
 }
