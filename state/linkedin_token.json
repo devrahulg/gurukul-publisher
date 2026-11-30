@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-29T10:58:35Z",
+  "checked_at": "2026-11-30T12:19:32Z",
   "active": true,
-  "days_left": 5.0,
+  "days_left": 3.9,
   "scope": "openid,profile,w_member_social",
   "status": "active"
 }
