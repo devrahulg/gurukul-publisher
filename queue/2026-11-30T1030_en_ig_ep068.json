@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep068-EN.mp4"
   },
   "caption": "Kiro in Your CI/CD Pipeline\n\nKiro isn't just for your local machine.\n\nOne Kiro tip a day. Episode 68.\n\n#KiroCICD #DevOps #theAIgurukul #keepgrowing #doubletap",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-12-01T02:59:53Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-12-01T02:59:53Z"
 }
