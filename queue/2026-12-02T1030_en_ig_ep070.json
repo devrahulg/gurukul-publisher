@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep070-EN.mp4"
   },
   "caption": "Powers Recap: Kiro's Integration Ecosystem\n\nAll of Kiro's powers, in 30 seconds.\n\nOne Kiro tip a day. Episode 70.\n\n#PowersRecap #Module6 #KiroIntegrations #theAIgurukul #likeforlikes",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-12-02T16:40:53Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-12-02T16:40:53Z"
 }
