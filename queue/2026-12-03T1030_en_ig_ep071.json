@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep071-EN.mp4"
   },
   "caption": "Autonomous Mode vs Supervised Mode in Kiro\n\nWhich mode should you actually be using?\n\nOne Kiro tip a day. Episode 71.\n\n#AutonomousMode #SupervisedMode #KiroModes #theAIgurukul #sharethis",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-12-03T18:42:00Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-12-03T18:42:00Z"
 }

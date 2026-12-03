@@ -28,6 +28,18 @@
     "category_id": "27",
     "made_for_kids": false
   },
-  "status": "queued",
-  "attempts": 0
+  "status": "failed",
+  "attempts": 1,
+  "history": [
+    {
+      "at": "2026-12-03T18:42:01Z",
+      "event": "uploading to YouTube"
+    },
+    {
+      "at": "2026-12-03T18:42:01Z",
+      "event": "failed: Could not download Drive file 1GlNFYcwMRFEsF88amVh3i0o9SgN1DnSO: Drive download: HTTP 404: {   \"error\": {     \"code\": 404,     \"message\": \"File not found: 1GlNF"
+    }
+  ],
+  "updated_at": "2026-12-03T18:42:01Z",
+  "last_error": "Could not download Drive file 1GlNFYcwMRFEsF88amVh3i0o9SgN1DnSO: Drive download: HTTP 404: {   \"error\": {     \"code\": 404,     \"message\": \"File not found: 1GlNFYcwMRFEsF88amVh3i0o9SgN1DnSO.\",     \"errors\": [       {         \"message\": \"File not found: 1GlNFYcwMRFEsF88amVh3i0o9SgN1DnSO.\",         \"domain\": \"global\",         \"reason\": \"notFound\",         \"location\": \"fileId\",         \"locationType\": \"parameter\"       }     ]   } } "
 }
