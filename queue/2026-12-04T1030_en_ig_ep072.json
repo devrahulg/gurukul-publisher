@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep072-EN.mp4"
   },
   "caption": "What Autopilot Actually Picks For You\n\nAutopilot isn't picking randomly — here's the logic.\n\nOne Kiro tip a day. Episode 72.\n\n#KiroAutopilot #ModelSelection #theAIgurukul #likeforlikes #reachyourgoals",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-12-04T18:53:25Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-12-04T18:53:25Z"
 }

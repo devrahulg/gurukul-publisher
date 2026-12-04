@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep072-HI.mp4"
   },
   "caption": "Autopilot असल में आपके लिए क्या चुनता है\n\nAutopilot रैंडम नहीं चुन रहा — यहाँ है असली लॉजिक।\n\nरोज़ एक Kiro टिप, हिंदी में। Episode 72.\n\n#KiroAutopilot #ModelSelection #KiroHindi #theAIgurukul #trending",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-12-04T18:53:25Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-12-04T18:53:25Z"
 }
