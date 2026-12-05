@@ -1,8 +1,8 @@
 {
-  "ran_at": "2026-12-04T18:53:25Z",
-  "missed": 2,
+  "ran_at": "2026-12-05T01:40:01Z",
+  "missed": 0,
   "youtube_done": 0,
-  "youtube_errors": 0,
+  "youtube_errors": 2,
   "instagram_done": 0,
   "instagram_errors": 0,
   "accounts": {
@@ -18,15 +18,15 @@
       "missed": 1,
       "scheduled": 135,
       "uploading": 1,
-      "failed": 30,
-      "queued": 7
+      "failed": 31,
+      "queued": 6
     },
     "hi_yt": {
       "published": 1,
       "missed": 1,
       "scheduled": 36,
-      "failed": 31,
-      "queued": 7
+      "failed": 32,
+      "queued": 6
     },
     "en_ig": {
       "published": 137,
