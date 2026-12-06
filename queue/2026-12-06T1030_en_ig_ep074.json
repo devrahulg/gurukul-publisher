@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep074-EN.mp4"
   },
   "caption": "How Kiro Agents Learn Across Sessions\n\nKiro's agents remember more than you'd think.\n\nOne Kiro tip a day. Episode 74.\n\n#AgentLearning #KiroAgents #theAIgurukul #successmindset #sharethis",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-12-06T17:45:19Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-12-06T17:45:19Z"
 }
