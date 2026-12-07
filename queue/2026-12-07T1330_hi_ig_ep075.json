@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep075-HI.mp4"
   },
   "caption": "Kiro में Claude, Deepseek और MiniMax में चुनाव\n\nKiro आपको AI मॉडल्स का असली चुनाव देता है।\n\nरोज़ एक Kiro टिप, हिंदी में। Episode 75.\n\n#KiroModels #ClaudeAI #ModelChoice #KiroHindi #theAIgurukul",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-12-07T21:40:05Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-12-07T21:40:05Z"
 }

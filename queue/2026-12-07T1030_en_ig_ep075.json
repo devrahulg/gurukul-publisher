@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep075-EN.mp4"
   },
   "caption": "Choosing Between Claude, Deepseek, and MiniMax in Kiro\n\nKiro gives you a real choice of AI models.\n\nOne Kiro tip a day. Episode 75.\n\n#KiroModels #ClaudeAI #ModelChoice #theAIgurukul #foryourpage",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-12-07T21:40:05Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-12-07T21:40:05Z"
 }
