@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep076-HI.mp4"
   },
   "caption": "Cloud Sessions: Kiro को ऑफ़लाइन भी काम करने दें\n\nअपना लैपटॉप बंद करें। Kiro चलता रहेगा।\n\nरोज़ एक Kiro टिप, हिंदी में। Episode 76.\n\n#CloudSessions #KiroCloud #KiroHindi #theAIgurukul #fyp",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-12-08T19:42:01Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-12-08T19:42:01Z"
 }
