@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:28:47Z",
+  "generated_at": "2026-12-09T15:09:01Z",
   "accounts": {
     "hi_ig": {
       "same_as": "en_ig"
@@ -24,7 +24,7 @@
       "channel_id": "UCG8Hpy65F63otVdaM6Klynw",
       "title": "The AI Gurukul",
       "subscribers": 45,
-      "views": 9173,
+      "views": 9274,
       "videos": 226
     },
     "li_page": {
@@ -37,25 +37,25 @@
       "missed": 1,
       "scheduled": 135,
       "uploading": 1,
-      "failed": 34,
-      "queued": 3
+      "failed": 35,
+      "queued": 2
     },
     "hi_yt": {
       "published": 1,
       "missed": 1,
       "scheduled": 36,
-      "failed": 35,
-      "queued": 3
+      "failed": 36,
+      "queued": 2
     },
     "en_ig": {
       "published": 137,
-      "missed": 33,
-      "queued": 5
+      "missed": 34,
+      "queued": 4
     },
     "hi_ig": {
       "published": 36,
-      "missed": 34,
-      "queued": 5
+      "missed": 35,
+      "queued": 4
     },
     "li_page": {
       "published": 1
