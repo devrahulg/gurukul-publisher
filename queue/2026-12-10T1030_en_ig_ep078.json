@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep078-EN.mp4"
   },
   "caption": "Giving Kiro Context With Files, URLs, and Docs\n\nKiro can read more than just your code.\n\nOne Kiro tip a day. Episode 78.\n\n#ContextProviders #KiroChat #theAIgurukul #explorepage #keepgrowing",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-12-11T01:53:47Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-12-11T01:53:47Z"
 }
