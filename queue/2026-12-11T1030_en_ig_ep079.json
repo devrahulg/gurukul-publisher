@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep079-EN.mp4"
   },
   "caption": "When to Use Supervised Mode Instead of Autopilot\n\nAutopilot is fast. Sometimes that's the wrong call.\n\nOne Kiro tip a day. Episode 79.\n\n#SupervisedMode #KiroBestPractice #theAIgurukul #foryourpage #fyp",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-12-11T17:56:01Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-12-11T17:56:01Z"
 }
