@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:25:58Z",
+  "generated_at": "2026-12-12T17:04:03Z",
   "accounts": {
     "hi_ig": {
       "same_as": "en_ig"
@@ -24,7 +24,7 @@
       "channel_id": "UCG8Hpy65F63otVdaM6Klynw",
       "title": "The AI Gurukul",
       "subscribers": 45,
-      "views": 9477,
+      "views": 9565,
       "videos": 226
     },
     "li_page": {
@@ -52,8 +52,8 @@
     },
     "hi_ig": {
       "published": 36,
-      "missed": 37,
-      "queued": 2
+      "missed": 38,
+      "queued": 1
     },
     "li_page": {
       "published": 1
