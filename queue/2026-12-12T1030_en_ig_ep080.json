@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep080-EN.mp4"
   },
   "caption": "Modes Recap: Picking the Right Kiro Gear\n\nEvery Kiro mode, in 30 seconds.\n\nOne Kiro tip a day. Episode 80.\n\n#ModesRecap #Module7 #theAIgurukul #sharethis #viral",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-12-13T01:27:15Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-12-13T01:27:15Z"
 }

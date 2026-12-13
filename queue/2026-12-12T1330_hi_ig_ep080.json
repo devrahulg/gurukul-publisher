@@ -9,6 +9,13 @@
     "file_name": "Kiro-Ep080-HI.mp4"
   },
   "caption": "मोड्स रीकैप: सही Kiro गियर चुनना\n\nहर Kiro मोड, 30 सेकंड में।\n\nरोज़ एक Kiro टिप, हिंदी में। Episode 80.\n\n#ModesRecap #Module7 #KiroHindi #theAIgurukul #trending",
-  "status": "queued",
-  "attempts": 0
+  "status": "missed",
+  "attempts": 0,
+  "history": [
+    {
+      "at": "2026-12-13T01:27:15Z",
+      "event": "missed: more than 600 min past its time"
+    }
+  ],
+  "updated_at": "2026-12-13T01:27:15Z"
 }
