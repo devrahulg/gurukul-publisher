@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:00:06Z",
+  "generated_at": "2026-12-29T09:47:17Z",
   "accounts": {
     "hi_ig": {
       "same_as": "en_ig"
@@ -10,7 +10,7 @@
     "en_ig": {
       "username": "theai_gurukul",
       "account_type": "MEDIA_CREATOR",
-      "followers": 15,
+      "followers": 16,
       "posts": 193,
       "publishing_quota": {
         "quota_usage": 0,
@@ -24,7 +24,7 @@
       "channel_id": "UCG8Hpy65F63otVdaM6Klynw",
       "title": "The AI Gurukul",
       "subscribers": 46,
-      "views": 10930,
+      "views": 10986,
       "videos": 226
     },
     "li_page": {
